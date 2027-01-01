@@ -44,8 +44,7 @@ public class NhanVienPanel extends JPanel {
         themO(form, "Tên đăng nhập:", txtTenDN);
         themO(form, "Mật khẩu:", txtMK);
         themO(form, "Trạng thái:", cboTrangThai);
-        form.add(new JLabel("(Khi sửa: để trống"));
-        form.add(new JLabel("mật khẩu = giữ cũ)"));
+        
 
         JPanel nut = new JPanel(new FlowLayout(FlowLayout.LEFT));
         JButton btnThem = new JButton("Thêm");
